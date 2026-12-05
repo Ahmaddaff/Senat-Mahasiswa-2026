@@ -1,0 +1,9 @@
+:root { --navy:#1e3a8a; --gold:#f59e0b; }
+section[id] { scroll-margin-top: 6rem; }
+.badge-status { font-size: 11px; font-weight: 700; padding: 2px 10px; border-radius: 9999px; }
+.progress-track { height: 8px; border-radius: 9999px; background: #e2e8f0; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 9999px; background: linear-gradient(90deg,#2563eb,#f59e0b); transition: width .4s; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
