@@ -1,0 +1,8 @@
+const LEGISLASI = [
+  { id:'uud-lk-2026', nomor:'UUD LK 2026', judul:'Undang-Undang Dasar Lembaga Kemahasiswaan 2026', kategori:'UUD', status:'BERLAKU', tahun:2026, ringkasan:'Konstitusi tertinggi tata kelola Lembaga Kemahasiswaan Universitas Amikom Purwokerto.', progres:100, tags:['konstitusi','lembaga kemahasiswaan'] },
+  { id:'uu-turunan-01', nomor:'UU-TL 01/2026', judul:'UU Turunan tentang Tata Kelola Organisasi', kategori:'UU Turunan', status:'BERLAKU', tahun:2026, ringkasan:'Aturan pelaksanaan pembentukan dan tugas organ Lembaga Kemahasiswaan.', progres:100, tags:['organisasi','tata kelola'] },
+  { id:'tap-muswa-02', nomor:'TAP MUSWA 02/2026', judul:'Tap MUSWA tentang Garis Besar Program Kerja', kategori:'TAP MUSWA', status:'BERLAKU', tahun:2026, ringkasan:'Penetapan arah kebijakan dan program kerja Senat Mahasiswa 2026.', progres:100, tags:['program kerja','kebijakan'] },
+  { id:'sk-ketua-03', nomor:'SK Ketua 03/2026', judul:'SK Pembentukan Komisi Legislatif', kategori:'SK', status:'BERLAKU', tahun:2026, ringkasan:'Pembentukan komisi-komisi legislatif dan penugasan anggotanya.', progres:100, tags:['komisi','sk'] },
+  { id:'raperda-aspirasi', nomor:'RANP 04/2026', judul:'Rancangan Peraturan Aspirasi Mahasiswa', kategori:'Rancangan', status:'DALAM PENGAJIAN', tahun:2026, ringkasan:'Mekanisme penyerapan dan tindak lanjut aspirasi mahasiswa secara transparan.', progres:65, tags:['aspirasi','rancangan'] },
+  { id:'tata-tertib-sidang', nomor:'TAT 05/2026', judul:'Tata Tertib Sidang Senat', kategori:'Regulasi', status:'DALAM PENGAJIAN', tahun:2026, ringkasan:'Aturan prosedur sidang, quorum, dan mekanisme pengambilan keputusan.', progres:40, tags:['sidang','tata tertib'] }
+];
