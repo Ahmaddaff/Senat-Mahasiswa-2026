@@ -1,0 +1,9 @@
+{
+  "name": "Portal Senat Mahasiswa 2026",
+  "short_name": "Senat 2026",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "description": "Transparansi legislasi dan aspirasi Senat Mahasiswa Universitas Amikom Purwokerto 2026"
+}
