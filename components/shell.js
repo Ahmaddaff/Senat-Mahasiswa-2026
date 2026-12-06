@@ -16,6 +16,7 @@ const SHELL = {
         <a href="#aspirasi" class="rounded-full bg-blue-800 px-5 py-2 text-sm font-bold text-white hover:bg-blue-900">Sampaikan Aspirasi</a>
       </nav>
     </header>`,
+  backToTop: `<button type="button" id="keAtas" aria-label="Kembali ke atas" class="fixed bottom-20 right-5 z-40 hidden rounded-full bg-blue-800 p-3 text-xl text-white shadow-lg hover:bg-blue-900">↑</button>`,
   footer: `
     <footer class="bg-slate-900 py-12 text-slate-300">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

@@ -10,6 +10,10 @@ function init() {
   document.getElementById('agenda').innerHTML = renderAgenda();
   document.getElementById('struktur').innerHTML = renderStruktur();
   document.getElementById('mobilebar').innerHTML = MOBILE_BAR;
+  document.body.insertAdjacentHTML('beforeend', SHELL.backToTop);
+  const keAtas = document.getElementById('keAtas');
+  addEventListener('scroll', () => keAtas.classList.toggle('hidden', scrollY < 400));
+  keAtas.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
   initFilters();
   initVoting();
   initSearch();
