@@ -1,0 +1,4 @@
+function initFilters() {
+  initFilterLegislasi();
+  initFilterAspirasi();
+}
