@@ -5,7 +5,7 @@ function init() {
   document.getElementById('footer').innerHTML = SHELL.footer;
   document.getElementById('hero').innerHTML = HERO;
   document.getElementById('stats').innerHTML = renderStats();
-  document.getElementById('legislasi').innerHTML = renderLegislasi();
+  document.getElementById('legislasi').innerHTML = SEARCH_BAR + renderLegislasi();
   document.getElementById('aspirasi').innerHTML = renderAspirasi();
   document.getElementById('agenda').innerHTML = renderAgenda();
   document.getElementById('struktur').innerHTML = renderStruktur();
