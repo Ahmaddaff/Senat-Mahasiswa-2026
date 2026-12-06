@@ -6,6 +6,7 @@ function init() {
   document.getElementById('hero').innerHTML = HERO;
   document.getElementById('stats').innerHTML = renderStats();
   document.getElementById('legislasi').innerHTML = SEARCH_BAR + renderLegislasi();
+  ASPIRASI.unshift(...muatUsulan());
   document.getElementById('aspirasi').innerHTML = renderAspirasi();
   document.getElementById('agenda').innerHTML = renderAgenda();
   document.getElementById('struktur').innerHTML = renderStruktur();
