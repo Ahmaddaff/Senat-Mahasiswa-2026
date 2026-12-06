@@ -20,6 +20,15 @@ function renderAspirasi() {
         <h2 id="aspirasi-title" class="text-3xl font-extrabold tracking-tight text-blue-950">Papan Aspirasi</h2>
         <p class="mt-2 text-slate-600">Dukung usulan yang paling kamu pedulikan. Satu suara per perangkat untuk tiap aspirasi.</p>
         <div id="filterAspirasi" class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter status aspirasi"></div>
+        <form id="formAspirasi" class="mt-6 rounded-2xl border border-blue-100 bg-slate-50 p-5" aria-label="Ajukan aspirasi baru">
+          <h3 class="font-extrabold text-blue-950">Ajukan aspirasimu</h3>
+          <div class="mt-3 grid gap-3 sm:grid-cols-2">
+            <input id="aspJudul" type="text" maxlength="120" required placeholder="Judul usulan" aria-label="Judul usulan" class="rounded-xl border border-blue-200 bg-white px-3 py-2 text-sm outline-none focus:border-blue-500" />
+            <select id="aspKategori" aria-label="Kategori usulan" class="rounded-xl border border-blue-200 bg-white px-3 py-2 text-sm outline-none focus:border-blue-500"><option>Fasilitas</option><option>Transparansi</option><option>Edukasi</option><option>Lainnya</option></select>
+          </div>
+          <textarea id="aspRingkasan" rows="2" maxlength="300" required placeholder="Jelaskan usulanmu secara singkat…" aria-label="Ringkasan usulan" class="mt-3 w-full rounded-xl border border-blue-200 bg-white px-3 py-2 text-sm outline-none focus:border-blue-500"></textarea>
+          <button type="submit" class="mt-3 rounded-full bg-blue-800 px-6 py-2.5 text-sm font-bold text-white hover:bg-blue-900">Kirim Aspirasi</button>
+        </form>
         <div id="gridAspirasi" class="mt-4 space-y-4">${cards}</div>
       </div>
     </section>`;
