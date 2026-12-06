@@ -18,7 +18,10 @@ function renderLegislasi() {
       <h2 id="legislasi-title" class="text-3xl font-extrabold tracking-tight text-blue-950">Produk Legislasi</h2>
       <p class="mt-2 text-slate-600">Dokumen hukum dan rancangan yang sedang dibahas Senat.</p>
       <div id="filterLegislasi" class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter kategori legislasi"></div>
-      <p id="hasilLegislasi" role="status" aria-live="polite" class="mt-3 text-sm text-slate-500"></p>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+        <p id="hasilLegislasi" role="status" aria-live="polite" class="text-sm text-slate-500"></p>
+        <button type="button" id="eksporLegislasi" class="rounded-full border-2 border-blue-200 px-4 py-1.5 text-xs font-bold text-blue-800 hover:border-blue-400">Unduh ringkasan (.txt)</button>
+      </div>
       <div id="gridLegislasi" class="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">${cards}</div>
     </section>`;
 }
