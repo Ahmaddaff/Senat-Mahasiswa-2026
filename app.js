@@ -18,6 +18,7 @@ function init() {
   initVoting();
   initSearch();
   initShortcuts();
+  initScrollSpy();
   sinkronSuara();
 }
 document.addEventListener('DOMContentLoaded', init);
