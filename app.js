@@ -1,0 +1,19 @@
+/* Portal Senat Mahasiswa 2026 — client bootstrap */
+function init() {
+  document.getElementById('announcement').innerHTML = SHELL.announcement;
+  document.getElementById('navbar').innerHTML = SHELL.navbar;
+  document.getElementById('footer').innerHTML = SHELL.footer;
+  document.getElementById('hero').innerHTML = HERO;
+  document.getElementById('stats').innerHTML = renderStats();
+  document.getElementById('legislasi').innerHTML = renderLegislasi();
+  document.getElementById('aspirasi').innerHTML = renderAspirasi();
+  document.getElementById('agenda').innerHTML = renderAgenda();
+  document.getElementById('struktur').innerHTML = renderStruktur();
+  document.getElementById('mobilebar').innerHTML = MOBILE_BAR;
+  initFilters();
+  initVoting();
+  initSearch();
+  initShortcuts();
+  sinkronSuara();
+}
+document.addEventListener('DOMContentLoaded', init);
