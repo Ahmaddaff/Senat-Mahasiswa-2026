@@ -19,6 +19,7 @@ function init() {
   initSearch();
   initShortcuts();
   initScrollSpy();
+  initExport();
   sinkronSuara();
 }
 document.addEventListener('DOMContentLoaded', init);
