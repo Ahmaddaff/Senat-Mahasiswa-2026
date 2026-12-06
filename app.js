@@ -20,6 +20,7 @@ function init() {
   initShortcuts();
   initScrollSpy();
   initExport();
+  initAspirasiForm();
   sinkronSuara();
 }
 document.addEventListener('DOMContentLoaded', init);
