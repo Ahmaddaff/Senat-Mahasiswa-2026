@@ -33,5 +33,6 @@ function terapkanFilterLegislasi() {
     card.classList.toggle('hidden', !show);
     if (show) tampil++;
   });
-  document.getElementById('hasilLegislasi').textContent = tampil + ' produk ditampilkan';
+  const el = document.getElementById('hasilLegislasi');
+  el.textContent = tampil ? tampil + ' produk ditampilkan' : 'Tidak ada produk yang cocok. Coba kata kunci lain.';
 }
